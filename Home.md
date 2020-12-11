@@ -1,0 +1,7 @@
+1. Clone OSS-7 Cod
+2. Download Cmake
+3. Download a gcc compiler (GNU arm Embedded)
+4. Create a build directory
+5. Go to the build directory
+6.Run `cmake ../dash7-ap-open-source-stack/stack/ -DAPP_GATEWAY=y -DAPP_SENSOR_PUSH=y -DAPP_SENSOR_PULL=y -DAPP_SENSOR_ACTION=y -DTOOLCHAIN_DIR=<path to gcc directory>`
+7. Run `make`

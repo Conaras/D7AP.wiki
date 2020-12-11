@@ -6,5 +6,5 @@
 4. Extract downloaded files from the "Downloads" directory
 5. Create a build directory
 6. Go to the build directory
-7.Run `cmake ../dash7-ap-open-source-stack/stack/ -DAPP_GATEWAY=y -DAPP_SENSOR_PUSH=y -DAPP_SENSOR_PULL=y -DAPP_SENSOR_ACTION=y -DTOOLCHAIN_DIR=<path to gcc directory>`
+7. Run `cmake ../dash7-ap-open-source-stack/stack/ -DAPP_GATEWAY=y -DAPP_SENSOR_PUSH=y -DAPP_SENSOR_PULL=y -DAPP_SENSOR_ACTION=y -DTOOLCHAIN_DIR=<path to gcc directory>`
 8. Run `make`

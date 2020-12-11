@@ -1,6 +1,6 @@
 # Implementation of D7AP Communication
 ### OS: Ubuntu 20.04.1
-1. Clone OSS-7 Cod
+1. Clone OSS-7 Code
 2. Download Cmake from the 
 3. Download a gcc compiler [GNU arm Embedded](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
 4. Extract downloaded files from the "Downloads" directory
